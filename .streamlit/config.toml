@@ -1,0 +1,16 @@
+# Configuration de Streamlit pour SorghoScan
+
+[server]
+# Taille maximale d'une photo chargée, en Mo.
+maxUploadSize = 10
+
+[browser]
+# Pas d'envoi de statistiques d'utilisation à Streamlit.
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1F4D2B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+textColor = "#1F2430"
